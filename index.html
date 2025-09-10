@@ -1,32 +1,43 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <h1>History of Basketball</h1>
-    <hr />
-    <p><b>Basketball</b> began with its invention in 1891 in Springfield
-    by Canadian physical instructor James Naismith.....</p>
+<html lang="en">
 
-    <h2>Early History</h2>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <dl>
-      <dt><b>Invention of Game</b></dt>
-      <dd>A game to basketball is mentioned in a 1591 boook published
-          in Frankfurt am Main that reports on the lifstyles and customs
-          of coastal North American resident, <i>Wahrhafftige Abconterfaytung
-          der Wilden</i>.....<br />First game was played on March, 11<sup>th</sup>, 1892</dd>
-    <b>Naismith Original Rules</b>
+<body>
+    <div class="container" id="Division">
+        <h1 id="heading">Hello, World!</h1>
+        <p>Click the button to see some JavaScript magic.</p>
+        <button id="button" onmouseover="changeHeading()" onmouseout="resetHeading()">Click Me</button>
+         <h1 id="counterDisplay">Count: 0</h1>
+        <button id="clickButton">Click Me</button>
+    </div>
+    <script>
+        function changeHeading() {
+        document.getElementById("heading").textContent = "Hello, World!";
+        }
+        function resetHeading() {
+            document.getElementById("heading").textContent = "Ni Hao!";
+        }
+        let count= 0;
+        const counterDisplay = document.getElementById('counterDisplay');
+        const clickButton = document.getElementById('clickButton');
 
-  <ol>
-    <li>The ball may be thrown in any direction with one or both hands.</li>
-    <li>The ball may be batted in any direction with one or both hands.</li>
-    <li>A player cannot run with the ball, the player must thrown it from
-        the spot on which he catches it, allowance to be made for a man who
-        catches the ball when running at good</li>
-  </ol>
-</dl>
-  </head>
-  <body>
+        clickButton.addEventListener('click',function () {
+        count++;
+        counterDisplay.textContent = 'Count: ' + count;
+        });
+        const button =  document.getElementById("button")
+        const box =  document.getElementById("Division")
 
+        button.addEventListener("click" ,function () {
+        const color = '#' + Math.floor(Math.random()*16777215).toString(16);
+        box.style.background = color;
+        } );
+    </script>
+</body>
 
-  </body>
 </html>
